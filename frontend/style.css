@@ -1,0 +1,379 @@
+
+/* =========================
+   RESET & BASE
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #1e293b;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    height: 75px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #111827;
+    color: white;
+}
+
+.navbar h2 {
+    font-size: 23px;
+    letter-spacing: -1px;
+}
+
+.navbar h2 span {
+    color: #60a5fa;
+}
+
+.navbar p {
+    font-size: 14px;
+    color: #9ca3af;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+.container {
+    width: 84%;
+    max-width: 1250px;
+    margin: 60px auto;
+}
+
+/* =========================
+   HEADER
+========================= */
+.subtitle {
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* =========================
+   USERS SECTION
+========================= */
+.user-section {
+    margin-top: 45px;
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.section-title h2 {
+    font-size: 20px;
+}
+
+#userCount {
+    background: #e8efff;
+    color: #2563eb;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* =========================
+   USERS GRID
+========================= */
+.users-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.user-card {
+    background: #ffffff;
+    border: 1px solid #e5eaf0;
+    border-radius: 14px;
+    padding: 25px;
+    transition: background 0.2s ease;
+}
+
+.user-card:hover {
+    background: #fafcff;
+}
+
+.user-avatar {
+    width: 48px;
+    height: 48px;
+    background: #e8efff;
+    color: #2563eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.user-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.user-email {
+    color: #64748b;
+    font-size: 14px;
+    word-break: break-word;
+}
+
+.user-divider {
+    border: none;
+    border-top: 1px solid #edf0f4;
+    margin: 22px 0;
+}
+
+.user-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.user-info span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.user-info strong {
+    font-size: 14px;
+    color: #334155;
+}
+
+/* =========================
+   EDIT & DELETE BUTTONS
+========================= */
+.user-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.user-actions button {
+    flex: 1;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.edit-btn {
+    background: #e8efff;
+    color: #2563eb;
+}
+
+.edit-btn:hover {
+    background: #d5e4ff;
+}
+
+.delete-btn {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.delete-btn:hover {
+    background: #fecaca;
+}
+
+/* =========================
+   PAGINATION
+========================= */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 40px 0;
+    flex-wrap: wrap;
+}
+
+#pageNumbers {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pagination button {
+    padding: 10px 16px;
+    border: 1px solid #e2e8f0;
+    background: #ffffff;
+    color: #334155;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+    background: #eff6ff;
+}
+
+.pagination button.active {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+.pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* =========================
+   EDIT MODAL
+========================= */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.6);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 16px;
+}
+
+.modal-content h2 {
+    margin-bottom: 24px;
+    color: #1e293b;
+    font-size: 24px;
+}
+
+/* =========================
+   EDIT FORM
+========================= */
+#editForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#editForm label {
+    font-size: 14px;
+    color: #475569;
+    font-weight: 600;
+}
+
+#editForm input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dbe2ea;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+#editForm input:focus {
+    border-color: #2563eb;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.modal-buttons button {
+    padding: 11px 17px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#cancelEdit {
+    background: #f1f5f9;
+    color: #334155;
+}
+
+#saveEdit {
+    background: #2563eb;
+    color: white;
+}
+
+#saveEdit:hover {
+    background: #1d4ed8;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media (max-width: 900px) {
+    .users-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .container {
+        width: 90%;
+    }
+}
+
+@media (max-width: 600px) {
+    .users-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .navbar p {
+        font-size: 12px;
+    }
+
+    .container {
+        margin: 35px auto;
+    }
+
+    .header h1 {
+        font-size: 29px;
+    }
+
+    .pagination {
+        gap: 6px;
+    }
+
+    .pagination button {
+        padding: 9px 12px;
+    }
+
+    .modal-content {
+        padding: 22px;
+    }
+}
